@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Soundify",
+    "slug": "soundify",
+    "scheme": "soundify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#050816"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.soundify.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
+
+
